@@ -96,7 +96,7 @@ I run with the watch, which already uploads every run to Strava. Typing the same
 
 The splits show how the run really went: if heart rate climbs kilometre after kilometre at the same pace, there is fatigue or a start that was too fast. In the screenshot it goes from 142 to 155 beats at almost the same pace.
 
-The credentials stay on the phone and do not travel in the backup. The cost of having no server is that each person has to create their own Strava connection, and Strava [requires a subscription](https://developers.strava.com/docs/getting-started/) for that. Without Strava, runs are entered by hand and everything else works the same.
+The credentials stay on the phone. When exporting a backup you can choose to include those of the Strava app, so they need not be entered again on another phone. The permission to read the account is never saved: after importing, it has to be authorised again. The cost of having no server is that each person has to create their own Strava connection, and Strava [requires a subscription](https://developers.strava.com/docs/getting-started/) for that. Without Strava, runs are entered by hand and everything else works the same.
 
 ### What reaches Claude, and what Strava says
 
@@ -148,7 +148,7 @@ The biggest change was setting up the gym. Before, machines had to be typed in, 
 ![Three screens: the grid for picking machines by muscle group, the list of feasible exercises, and the question about the weight step.](./10-catalogo.jpg)
 *From the catalogue to the workout. By default, only exercises that can be done with the chosen machines appear.*
 
-**4. Open it to others.** In December I added English, 23 automated tests and an install notice. The history does not split when the language changes: the app knows that "Jalón al Pecho" and "Lat Pulldown" are the same exercise.
+**4. Open it to others.** In December I added English, automated tests and an install notice. The history does not split when the language changes: the app knows that "Jalón al Pecho" and "Lat Pulldown" are the same exercise.
 
 ![The same workout screen in Spanish and in English, with the same history and the same suggested load.](./11-idiomas.jpg)
 *The same workout in both languages.*
