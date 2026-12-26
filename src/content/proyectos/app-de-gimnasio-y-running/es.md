@@ -96,7 +96,7 @@ Corro con el reloj, que ya sube cada salida a Strava. Cargar los mismos números
 
 Los parciales sirven para leer cómo salió la carrera: si el pulso sube kilómetro a kilómetro con el mismo ritmo, hay fatiga o un arranque demasiado rápido. En la captura pasa de 142 a 155 pulsaciones con un ritmo casi igual.
 
-Las credenciales quedan solo en el teléfono y no viajan en el respaldo. El costo de no tener servidor es que cada persona tiene que crear su propia conexión en Strava, que [pide una suscripción](https://developers.strava.com/docs/getting-started/) para eso. Sin Strava, las carreras se anotan a mano y el resto funciona igual.
+Las credenciales quedan en el teléfono. Al exportar un respaldo se puede elegir guardar también las de la app de Strava, para no cargarlas de nuevo en otro teléfono. El permiso para leer la cuenta no se guarda nunca: al importar, hay que volver a autorizar. El costo de no tener servidor es que cada persona tiene que crear su propia conexión en Strava, que [pide una suscripción](https://developers.strava.com/docs/getting-started/) para eso. Sin Strava, las carreras se anotan a mano y el resto funciona igual.
 
 ### Qué le llega a Claude y qué dice Strava
 
@@ -148,7 +148,7 @@ El cambio más grande fue cargar el gimnasio. Antes había que escribir las máq
 ![Tres pantallas: la grilla para elegir máquinas por grupo muscular, la lista de ejercicios posibles y la pregunta por el escalón de peso.](./10-catalogo.jpg)
 *Del catálogo al entrenamiento. Por defecto solo aparecen los ejercicios que se pueden hacer con las máquinas elegidas.*
 
-**4. Abrirla a otros.** En diciembre sumé el inglés, 23 pruebas automáticas y un aviso para instalarla. El historial no se parte al cambiar de idioma: la app sabe que «Jalón al Pecho» y «Lat Pulldown» son el mismo ejercicio.
+**4. Abrirla a otros.** En diciembre sumé el inglés, pruebas automáticas y un aviso para instalarla. El historial no se parte al cambiar de idioma: la app sabe que «Jalón al Pecho» y «Lat Pulldown» son el mismo ejercicio.
 
 ![La misma pantalla de entrenamiento en castellano y en inglés, con el mismo historial y la misma sugerencia de peso.](./11-idiomas.jpg)
 *El mismo entrenamiento en los dos idiomas.*
