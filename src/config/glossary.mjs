@@ -86,6 +86,25 @@ export const glossary = [
     es: 'Formato de archivo con la forma 3D de una pieza como una malla de triángulos. Es lo que lee el laminador antes de imprimir.',
     en: 'A file format that stores the 3D shape of a part as a mesh of triangles. It is what the slicer reads before printing.',
   },
+  // --- App de gimnasio y running (definiciones redactadas por Claude: Bruno tiene que revisarlas) ---
+  {
+    id: 'rir',
+    terms: { es: ['RIR'], en: ['RIR'] },
+    es: 'Repeticiones en reserva: cuántas más se podrían haber hecho con buena técnica al terminar la serie.',
+    en: 'Reps in reserve: how many more could have been done with good form at the end of the set.',
+  },
+  {
+    id: 'pwa',
+    terms: { es: ['PWA'], en: ['PWA'] },
+    es: 'Aplicación web progresiva: una página que se instala en el teléfono y funciona como una app, también sin internet.',
+    en: 'Progressive web app: a web page that installs on the phone and works like an app, offline too.',
+  },
+  {
+    id: 'json',
+    terms: { es: ['JSON'], en: ['JSON'] },
+    es: 'Formato de texto para guardar datos ordenados, que un programa puede leer sin ambigüedad.',
+    en: 'A text format for structured data that a program can read without ambiguity.',
+  },
 ];
 
 const escapar = (texto) => texto.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
